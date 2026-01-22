@@ -1,0 +1,54 @@
+{
+  "name": "env-parser",
+  "version": "1.0.0",
+  "description": "Load, parse, and validate environment variables with a tiny, strict API.",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+ssh://git@github.com/miqdadamirali/env-parser.git"
+  },
+  "bugs": {
+    "url": "https://github.com/miqdadamirali/env-parser/issues"
+  },
+  "homepage": "https://github.com/miqdadamirali/env-parser#readme",
+  "keywords": [
+    "env",
+    "environment",
+    "dotenv",
+    "config",
+    "validation",
+    "typescript"
+  ],
+  "type": "module",
+  "sideEffects": false,
+  "main": "./dist/env.js",
+  "types": "./dist/env.d.ts",
+  "exports": {
+    ".": {
+      "types": "./dist/env.d.ts",
+      "default": "./dist/env.js"
+    }
+  },
+  "files": [
+    "dist"
+  ],
+  "scripts": {
+    "build": "tsc -p tsconfig.json",
+    "prepack": "npm run build",
+    "test": "vitest run",
+    "coverage": "vitest run --coverage"
+  },
+  "dependencies": {
+    "dotenv": "^16.4.5"
+  },
+  "devDependencies": {
+    "@types/node": "^20.11.30",
+    "@vitest/coverage-v8": "^2.1.9",
+    "typescript": "^5.6.3",
+    "vitest": "^2.1.9"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}
+
